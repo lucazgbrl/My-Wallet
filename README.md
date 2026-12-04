@@ -1,60 +1,78 @@
 # My Wallet
 
-Aplicação web para gerenciamento de despesas pessoais.
+A web application for managing personal expenses.
 
-Permite que usuários registrem e acompanhem gastos através de uma
-interface moderna conectada a uma API backend.
+It lets users record and track their spending through a modern interface connected to a back-end API.
 
-## Tecnologias
+🔗 **Back end:** [my-wallet-api](https://github.com/lucazgbrl/my-wallet-api)
+🌐 **Live demo:** [add deploy link]
 
--   Next.js
--   React
--   Redux
--   SASS
--   TypeScript
--   TailwindCSS
--   Axios
+![My Wallet dashboard](./docs/dashboard.png)
 
-## Funcionalidades
+## Tech Stack
 
--   Autenticação de usuários
--   Dashboard de despesas
--   Criação de transações
--   Edição de despesas
--   Remoção de despesas
--   Interface responsiva
+- Next.js
+- React
+- Redux
+- TypeScript
+- Tailwind CSS
+- SASS
+- Axios
 
-## Estrutura
+## Features
 
-src/ - components - pages - services - contexts - hooks - styles
+- User authentication
+- Expense dashboard
+- Create transactions
+- Edit expenses
+- Delete expenses
+- Responsive interface
 
-## Instalação
+## Project Structure
 
-Clone o repositório
+```
+src/
+├── components
+├── pages
+├── services
+├── contexts
+├── hooks
+└── styles
+```
 
+## Getting Started
+
+### Prerequisites
+
+The [My Wallet API](https://github.com/lucazgbrl/my-wallet-api) must be running.
+
+### Installation
+
+```bash
+# Clone the repository
 git clone https://github.com/lucazgbrl/my-wallet.git
 
-Entre na pasta
-
+# Enter the project folder
 cd my-wallet
 
-Instale as dependências
-
+# Install dependencies
 npm install
 
-Execute
-
+# Run the development server
 npm run dev
+```
 
-A aplicação ficará disponível em
+The app will be available at `http://localhost:3000`.
 
-http://localhost:3000
+### API integration
 
-## Integração com API
+Create a `.env.local` file in the project root:
 
+```env
 NEXT_PUBLIC_API_URL=http://localhost:3333
+```
 
-## Autor
+## Author
 
-Lucas Gabriel\
-https://github.com/lucazgbrl
+**Lucas Gabriel**
+[github.com/lucazgbrl](https://github.com/lucazgbrl)
