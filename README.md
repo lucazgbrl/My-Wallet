@@ -5,7 +5,7 @@ A web application for managing personal expenses.
 It lets users record and track their spending through a modern interface connected to a back-end API.
 
 🔗 **Back end:** [my-wallet-api](https://github.com/lucazgbrl/my-wallet-api)
-🌐 **Live demo:** [add deploy link]
+🌐 **Live demo:** [(https://my-wallet-woad.vercel.app/)]
 
 ![My Wallet dashboard](./docs/dashboard.png)
 
